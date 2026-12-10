@@ -28,7 +28,7 @@ const Save = (props) => {
 				<section {...blockProps}>
 					<div className="hero-wrapper verScroll_Col hero-container-video">
 
-						<video id="hero-video" className="hero-bg-img" style={{ backgroundImage: "url(" + mediaURL + ")" }} muted autoPlay playsinline loop aria-label="Hero background video">
+						<video id="hero-video" className="hero-bg-img" style={{ backgroundImage: "url(" + mediaURL + ")" }} muted autoPlay playsinline loop aria-hidden="true" tabindex="-1">
 							<source src={movieURL} type="video/mp4" />
 							<VideoFallback />
 						</video>
@@ -83,7 +83,7 @@ const Save = (props) => {
 
 				<section {...blockProps}>
 					<div className="hero-wrapper verScroll_Col hero-container-video">
-						<video id="hero-video" className="hero-bg-img" muted autoPlay playsinline loop aria-label="Hero background video">
+						<video id="hero-video" className="hero-bg-img" muted autoPlay playsinline loop aria-hidden="true" tabindex="-1">
 							<source src={movieURL} type="video/mp4" />
 							<VideoFallback />
 						</video>

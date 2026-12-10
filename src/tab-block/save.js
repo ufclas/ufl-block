@@ -15,7 +15,7 @@ const Save = (props) => {
 
 
     <div {...blockProps}>
-      <section className="tab-block pt-5">
+      <section className="tab-block pt-5" data-tab-block>
         <div className="container-fluid">
           <div className="row">
             <div className="col-12">
@@ -32,11 +32,11 @@ const Save = (props) => {
           </div>
           <div className={wrapperClass}>
             <div className="desktop-tab-link-col">
-              <div className="nav flex-column" id="tab-block" role="tablist">
+              <div className="nav flex-column desktop-tab-list" id="tab-block" role="tablist">
               </div>
             </div>
             <div className="tab-content-col">
-              <div className="tab-content" id={blockID}>
+              <div className="tab-content tab-items" id={blockID}>
                 <InnerBlocks.Content />
               </div>
             </div>
