@@ -77,7 +77,7 @@ const deprecated = [
 				<section {...blockProps}>
 					<div className="hero-wrapper verScroll_Col hero-container-video">
 
-						<video id="hero-video" className="hero-bg-img" style={{ backgroundImage: "url(" + mediaURL + ")" }} muted autoPlay playsinline loop>
+						<video id="hero-video" className="hero-bg-img" style={{ backgroundImage: "url(" + mediaURL + ")" }} muted autoPlay playsinline loop aria-hidden="true" tabindex="-1">
 							<source src={movieURL} type="video/mp4" />
 						</video>
 						<div className="banner-video-controls">
